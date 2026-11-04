@@ -40,9 +40,9 @@ export const DAY_BASE_HEX = [
   '#fff2cc',
   '#d9d2e9',
   '#f4cccc',
-  '#fce5cd',
   '#c9daf8',
   '#d9ead3',
+  '#fce5cd',
   '#d0e0e3',
 ] as const;
 
@@ -58,7 +58,7 @@ const TINT = {
   tab: 0.35,
   inner: 0.55,
   faint: 0.82,
-  wash: 0.9,
+  wash: 0.75,
 } as const;
 
 function clampByte(n: number): number {
@@ -98,7 +98,7 @@ export interface DayPalette {
   inner: string;
   /** The "Serie / S1…S5" header strip of the set matrix. */
   faint: string;
-  /** Backdrop behind a superset block and behind a day's content box. */
+  /** Backdrop behind a superset block (editor, preview and PDF). */
   wash: string;
 }
 
