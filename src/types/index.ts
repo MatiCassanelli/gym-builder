@@ -10,6 +10,7 @@ export const MUSCLE_GROUPS = [
   'Isquios',
   'Cuadriceps',
   'Cardio',
+  'Pliometria',
   'Movilidad',
   'Activacion',
   'Ejercicios en Cadena',

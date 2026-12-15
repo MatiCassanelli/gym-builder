@@ -143,6 +143,7 @@ export const MUSCLE_GROUP_COLOR: Record<MuscleGroup, string> = {
   Isquios: '#dd7e6b',
   Cuadriceps: '#d5a6bd',
   Cardio: '#d9d2e9',
+  Pliometria: '#a4c2f4',
   Movilidad: '#ffd966',
   Activacion: '#cccccc',
   'Ejercicios en Cadena': '#b4a7d6',
